@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T10:36:52+00:00",
- "generatedAtMs": 1796985397377,
+ "generatedAt": "2026-12-12T03:43:41+00:00",
+ "generatedAtMs": 1797047015671,
  "window": "month",
  "topN": 20,
  "minAccount": 10000000,
@@ -17,105 +17,117 @@
  ],
  "traders": [
   {
-   "addr": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
-   "name": "BobbyBigSize",
-   "accountValue": 26458106.623901002,
-   "monthPnl": 38259064.804758005,
-   "monthRoi": 1.4425111535,
+   "addr": "0x45d26f28196d226497130c4bac709d808fed4029",
+   "name": null,
+   "accountValue": 49093578.807873,
+   "monthPnl": 38072282.683105,
+   "monthRoi": 1.7003527841,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
-     "szi": 677.20729,
-     "entryPx": 49872.2,
-     "notionalUsd": 31668244.50227,
-     "leverage": "30x cross",
-     "liqPx": 64743.3699913707,
-     "uPnl": 2105627.642348,
+     "szi": 400.0,
+     "entryPx": 77001.5,
+     "notionalUsd": 19010400.0,
+     "leverage": "20x cross",
+     "liqPx": 129943.4423594173,
+     "uPnl": 11790238.69988,
      "entryTime": null,
-     "entrySince": 1796948115617
+     "entrySince": null
     },
     {
      "coin": "ETH",
      "side": "short",
-     "szi": 6923.2073,
-     "entryPx": 1574.97,
-     "notionalUsd": 10078043.634537,
-     "leverage": "25x cross",
-     "liqPx": 3201.5434002562,
-     "uPnl": 825853.634448,
+     "szi": 13950.0,
+     "entryPx": 2443.6,
+     "notionalUsd": 20333520.0,
+     "leverage": "20x cross",
+     "liqPx": 3803.4475054863,
+     "uPnl": 13754762.464533,
      "entryTime": null,
-     "entrySince": 1796950803409
+     "entrySince": null
+    },
+    {
+     "coin": "ATOM",
+     "side": "short",
+     "szi": 24600.0,
+     "entryPx": 10.1735,
+     "notionalUsd": 24644.28,
+     "leverage": "5x cross",
+     "liqPx": 1324.7798747795,
+     "uPnl": 225624.28346,
+     "entryTime": null,
+     "entrySince": null
     },
     {
      "coin": "SOL",
      "side": "short",
-     "szi": 121760.39,
-     "entryPx": 65.5935,
-     "notionalUsd": 6965790.15151,
+     "szi": 29220.0,
+     "entryPx": 93.2845,
+     "notionalUsd": 1685088.18,
      "leverage": "20x cross",
-     "liqPx": 155.9927218094,
-     "uPnl": 1020904.423343,
+     "liqPx": 1172.1433545371,
+     "uPnl": 1040687.79949,
      "entryTime": null,
-     "entrySince": 1796949843295
+     "entrySince": null
     },
     {
      "coin": "AVAX",
-     "side": "long",
-     "szi": 26309.1,
-     "entryPx": 8.3205,
-     "notionalUsd": 147473.02914,
+     "side": "short",
+     "szi": 9870.0,
+     "entryPx": 49.454,
+     "notionalUsd": 56944.965,
      "leverage": "10x cross",
-     "liqPx": null,
-     "uPnl": -71433.895566,
+     "liqPx": 3305.1555830369,
+     "uPnl": 431166.42719,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "BNB",
      "side": "short",
-     "szi": 469.711,
-     "entryPx": 758.429,
-     "notionalUsd": 207994.137043,
+     "szi": 128.0,
+     "entryPx": 697.335,
+     "notionalUsd": 57309.312,
      "leverage": "10x cross",
-     "liqPx": 24574.1761701963,
-     "uPnl": 148248.600227,
+     "liqPx": 238559.935604858,
+     "uPnl": 31949.60237,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "DOGE",
-     "side": "long",
-     "szi": 2797189.0,
-     "entryPx": 0.04899,
-     "notionalUsd": 132564.381088,
+     "side": "short",
+     "szi": 28166000.0,
+     "entryPx": 0.095443,
+     "notionalUsd": 1344504.01,
      "leverage": "10x cross",
-     "liqPx": null,
-     "uPnl": -4470.306844,
+     "liqPx": 1.1551901185,
+     "uPnl": 1343765.539625,
      "entryTime": null,
-     "entrySince": 1796947104212
+     "entrySince": null
     },
     {
      "coin": "XRP",
-     "side": "long",
-     "szi": 165561.0,
-     "entryPx": 0.795535,
-     "notionalUsd": 129129.30195,
+     "side": "short",
+     "szi": 2403000.0,
+     "entryPx": 1.483196,
+     "notionalUsd": 1871456.4,
      "leverage": "20x cross",
-     "liqPx": null,
-     "uPnl": -2580.354129,
+     "liqPx": 14.3305855346,
+     "uPnl": 1692664.211126,
      "entryTime": null,
-     "entrySince": 1796947313396
+     "entrySince": null
     },
     {
      "coin": "TAO",
-     "side": "long",
-     "szi": 2.19,
-     "entryPx": 310.142,
-     "notionalUsd": 314.4621,
+     "side": "short",
+     "szi": 1890.0,
+     "entryPx": 321.714,
+     "notionalUsd": 277546.5,
      "leverage": "5x cross",
-     "liqPx": null,
-     "uPnl": -364.74942,
+     "liqPx": 16202.1959141722,
+     "uPnl": 330494.69139,
      "entryTime": null,
      "entrySince": null
     }
@@ -130,117 +142,117 @@
   {
    "addr": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
    "name": null,
-   "accountValue": 52501427.39965401,
-   "monthPnl": 38249713.935459994,
-   "monthRoi": 0.721857449,
+   "accountValue": 50444610.78640399,
+   "monthPnl": 37638422.24921599,
+   "monthRoi": 0.8490335757,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
-     "szi": 886.1953,
-     "entryPx": 58088.0,
-     "notionalUsd": 41441150.8139,
+     "szi": 913.63223,
+     "entryPx": 57746.1,
+     "notionalUsd": 43421285.36298,
      "leverage": "40x cross",
-     "liqPx": 91043.8514358223,
-     "uPnl": 10036202.52766,
+     "liqPx": 89097.0665037739,
+     "uPnl": 9337417.938513,
      "entryTime": null,
-     "entrySince": 1796956320825
+     "entrySince": 1796991678451
     },
     {
      "coin": "ETH",
      "side": "short",
-     "szi": 29620.2919,
-     "entryPx": 1866.85,
-     "notionalUsd": 43117962.715911,
+     "szi": 29870.2469,
+     "entryPx": 1863.36,
+     "notionalUsd": 43538871.88144,
      "leverage": "25x cross",
-     "liqPx": 2770.7662403694,
-     "uPnl": 12178740.958129,
+     "liqPx": 2719.7722450161,
+     "uPnl": 12120226.730733,
      "entryTime": null,
-     "entrySince": null
+     "entrySince": 1796996230301
     },
     {
      "coin": "ATOM",
      "side": "long",
-     "szi": 26864.61,
-     "entryPx": 1.0865,
-     "notionalUsd": 26832.372468,
+     "szi": 26130.12,
+     "entryPx": 1.0772,
+     "notionalUsd": 26177.154216,
      "leverage": "5x cross",
      "liqPx": null,
-     "uPnl": -2356.258513,
+     "uPnl": -1972.532052,
      "entryTime": null,
-     "entrySince": 1796959084102
+     "entrySince": 1796991408749
     },
     {
      "coin": "SOL",
      "side": "short",
-     "szi": 3689.25,
+     "szi": 3680.97,
      "entryPx": 77.9686,
-     "notionalUsd": 211058.30325,
+     "notionalUsd": 212277.85893,
      "leverage": "20x cross",
-     "liqPx": 10564.2030390964,
-     "uPnl": 76587.367186,
+     "liqPx": 10249.9518323255,
+     "uPnl": 74722.231448,
      "entryTime": null,
-     "entrySince": null
+     "entrySince": 1796998017354
     },
     {
      "coin": "AVAX",
      "side": "long",
      "szi": 0.91,
      "entryPx": 5.8211,
-     "notionalUsd": 5.100914,
+     "notionalUsd": 5.250245,
      "leverage": "10x cross",
      "liqPx": null,
-     "uPnl": -0.196287,
+     "uPnl": -0.046956,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "BNB",
      "side": "short",
-     "szi": 21.831,
+     "szi": 21.288,
      "entryPx": 714.845,
-     "notionalUsd": 9667.050603,
+     "notionalUsd": 9531.254952,
      "leverage": "10x cross",
-     "liqPx": 1661197.019910719,
-     "uPnl": 5938.748551,
+     "liqPx": 1649048.2191604744,
+     "uPnl": 5686.38292,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "DOGE",
      "side": "short",
-     "szi": 36187.0,
+     "szi": 33638.0,
      "entryPx": 0.047047,
-     "notionalUsd": 1714.974304,
+     "notionalUsd": 1605.70993,
      "leverage": "10x cross",
-     "liqPx": 1023.3157983837,
-     "uPnl": -12.469835,
+     "liqPx": 1066.3565155253,
+     "uPnl": -23.129299,
      "entryTime": null,
-     "entrySince": null
+     "entrySince": 1796992632063
     },
     {
      "coin": "XRP",
      "side": "long",
-     "szi": 1419957.0,
-     "entryPx": 0.792221,
-     "notionalUsd": 1107495.46215,
+     "szi": 1679495.0,
+     "entryPx": 0.788519,
+     "notionalUsd": 1307990.706,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": -17425.11179,
+     "uPnl": -16323.53832,
      "entryTime": null,
-     "entrySince": 1796956333199
+     "entrySince": 1796991623337
     },
     {
      "coin": "TAO",
      "side": "short",
-     "szi": 336.609,
+     "szi": 299.989,
      "entryPx": 230.427,
-     "notionalUsd": 48333.68631,
+     "notionalUsd": 44053.38465,
      "leverage": "5x cross",
-     "liqPx": 107449.1013383643,
-     "uPnl": 29230.209883,
+     "liqPx": 116682.7124384046,
+     "uPnl": 25072.264534,
      "entryTime": null,
-     "entrySince": 1796957636008
+     "entrySince": 1796992164548
     }
    ],
    "rankPnl": 2,
@@ -251,439 +263,111 @@
    }
   },
   {
-   "addr": "0x45d26f28196d226497130c4bac709d808fed4029",
-   "name": null,
-   "accountValue": 49438225.173083,
-   "monthPnl": 37507254.528339,
-   "monthRoi": 1.6060698137,
+   "addr": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+   "name": "BobbyBigSize",
+   "accountValue": 24433093.924631003,
+   "monthPnl": 36981123.510779,
+   "monthRoi": 1.3298268932,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
-     "szi": 400.0,
-     "entryPx": 77001.5,
-     "notionalUsd": 18705200.0,
-     "leverage": "20x cross",
-     "liqPx": 130252.210382963,
-     "uPnl": 12095438.69988,
+     "szi": 875.01462,
+     "entryPx": 48997.9,
+     "notionalUsd": 41585944.83012,
+     "leverage": "30x cross",
+     "liqPx": 58014.4007833124,
+     "uPnl": 1287936.376604,
      "entryTime": null,
-     "entrySince": null
+     "entrySince": 1797007289182
     },
     {
      "coin": "ETH",
      "side": "short",
-     "szi": 13950.0,
-     "entryPx": 2443.6,
-     "notionalUsd": 20306875.5,
-     "leverage": "20x cross",
-     "liqPx": 3832.0432367067,
-     "uPnl": 13781406.964533,
-     "entryTime": null,
-     "entrySince": null
-    },
-    {
-     "coin": "ATOM",
-     "side": "short",
-     "szi": 24600.0,
-     "entryPx": 10.1735,
-     "notionalUsd": 24570.48,
-     "leverage": "5x cross",
-     "liqPx": 1341.9914712314,
-     "uPnl": 225698.08346,
+     "szi": 6602.2137,
+     "entryPx": 1568.88,
+     "notionalUsd": 9623386.68912,
+     "leverage": "25x cross",
+     "liqPx": 2837.4436089049,
+     "uPnl": 734724.036611,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "SOL",
      "side": "short",
-     "szi": 29220.0,
-     "entryPx": 93.2845,
-     "notionalUsd": 1671646.98,
+     "szi": 122273.65,
+     "entryPx": 65.495,
+     "notionalUsd": 7051399.12185,
      "leverage": "20x cross",
-     "liqPx": 1186.1761359443,
-     "uPnl": 1054128.99949,
+     "liqPx": 131.8107569936,
+     "uPnl": 956919.178989,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "AVAX",
-     "side": "short",
-     "szi": 9870.0,
-     "entryPx": 49.454,
-     "notionalUsd": 55325.298,
+     "side": "long",
+     "szi": 26309.1,
+     "entryPx": 8.3205,
+     "notionalUsd": 151790.35245,
      "leverage": "10x cross",
-     "liqPx": 3347.8971641634,
-     "uPnl": 432786.09419,
+     "liqPx": null,
+     "uPnl": -67116.572256,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "BNB",
      "side": "short",
-     "szi": 128.0,
-     "entryPx": 697.335,
-     "notionalUsd": 56680.064,
+     "szi": 469.711,
+     "entryPx": 758.429,
+     "notionalUsd": 210303.236319,
      "leverage": "10x cross",
-     "liqPx": 241638.0985248579,
-     "uPnl": 32578.85037,
+     "liqPx": 18702.1017842015,
+     "uPnl": 145939.500951,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "DOGE",
-     "side": "short",
-     "szi": 28166000.0,
-     "entryPx": 0.095443,
-     "notionalUsd": 1334843.072,
+     "side": "long",
+     "szi": 2125725.0,
+     "entryPx": 0.048778,
+     "notionalUsd": 101471.482875,
      "leverage": "10x cross",
-     "liqPx": 1.1688727037,
-     "uPnl": 1353426.477625,
+     "liqPx": null,
+     "uPnl": -2218.836791,
      "entryTime": null,
-     "entrySince": null
+     "entrySince": 1797010489134
     },
     {
      "coin": "XRP",
-     "side": "short",
-     "szi": 2403000.0,
-     "entryPx": 1.483196,
-     "notionalUsd": 1874219.85,
+     "side": "long",
+     "szi": 205663.0,
+     "entryPx": 0.788037,
+     "notionalUsd": 160170.3444,
      "leverage": "20x cross",
-     "liqPx": 14.5079648615,
-     "uPnl": 1689900.761126,
+     "liqPx": null,
+     "uPnl": -1899.891578,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "TAO",
-     "side": "short",
-     "szi": 1890.0,
-     "entryPx": 321.714,
-     "notionalUsd": 271385.1,
+     "side": "long",
+     "szi": 2.19,
+     "entryPx": 310.142,
+     "notionalUsd": 321.6015,
      "leverage": "5x cross",
-     "liqPx": 16407.721892785,
-     "uPnl": 336656.09139,
+     "liqPx": null,
+     "uPnl": -357.61002,
      "entryTime": null,
      "entrySince": null
     }
    ],
    "rankPnl": 3,
-   "rankRoi": 6,
-   "changes": {
-    "h1": {},
-    "h4": {}
-   }
-  },
-  {
-   "addr": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-   "name": null,
-   "accountValue": 82970939.993748,
-   "monthPnl": 27771757.293824,
-   "monthRoi": 0.5815183666,
-   "positions": [
-    {
-     "coin": "BTC",
-     "side": "long",
-     "szi": 201.20314,
-     "entryPx": 46240.3,
-     "notionalUsd": 9408862.43582,
-     "leverage": "20x cross",
-     "liqPx": null,
-     "uPnl": 105164.284205,
-     "entryTime": null,
-     "entrySince": 1796977845386
-    },
-    {
-     "coin": "ETH",
-     "side": "short",
-     "szi": 7877.4428,
-     "entryPx": 1460.99,
-     "notionalUsd": 11467114.709532,
-     "leverage": "15x cross",
-     "liqPx": 5058.7804641947,
-     "uPnl": 41775.917506,
-     "entryTime": null,
-     "entrySince": 1796977959609
-    },
-    {
-     "coin": "ATOM",
-     "side": "long",
-     "szi": 88502.86,
-     "entryPx": 0.9746,
-     "notionalUsd": 88396.656568,
-     "leverage": "5x cross",
-     "liqPx": null,
-     "uPnl": 2140.127485,
-     "entryTime": null,
-     "entrySince": 1796978031676
-    },
-    {
-     "coin": "SOL",
-     "side": "short",
-     "szi": 173742.72,
-     "entryPx": 59.432,
-     "notionalUsd": 9939647.26848,
-     "leverage": "20x cross",
-     "liqPx": 219.7751477969,
-     "uPnl": 386243.478339,
-     "entryTime": null,
-     "entrySince": 1796977853440
-    },
-    {
-     "coin": "AVAX",
-     "side": "short",
-     "szi": 14892.62,
-     "entryPx": 5.7274,
-     "notionalUsd": 83479.092148,
-     "leverage": "10x cross",
-     "liqPx": 1833.6388250369,
-     "uPnl": 1817.847777,
-     "entryTime": null,
-     "entrySince": 1796977890731
-    },
-    {
-     "coin": "BNB",
-     "side": "long",
-     "szi": 603.869,
-     "entryPx": 448.293,
-     "notionalUsd": 267401.043497,
-     "leverage": "5x cross",
-     "liqPx": null,
-     "uPnl": -3309.260411,
-     "entryTime": null,
-     "entrySince": 1796979146182
-    },
-    {
-     "coin": "DOGE",
-     "side": "short",
-     "szi": 27714338.0,
-     "entryPx": 0.048558,
-     "notionalUsd": 1313437.906496,
-     "leverage": "10x cross",
-     "liqPx": 1.0276896325,
-     "uPnl": 32324.724169,
-     "entryTime": null,
-     "entrySince": 1796977852026
-    },
-    {
-     "coin": "XRP",
-     "side": "short",
-     "szi": 359527.0,
-     "entryPx": 0.783018,
-     "notionalUsd": 280413.08365,
-     "leverage": "10x cross",
-     "liqPx": 79.3406274962,
-     "uPnl": 1103.179312,
-     "entryTime": null,
-     "entrySince": 1796977891802
-    },
-    {
-     "coin": "TAO",
-     "side": "short",
-     "szi": 2944.313,
-     "entryPx": 154.737,
-     "notionalUsd": 422773.90367,
-     "leverage": "5x cross",
-     "liqPx": 9082.4870335256,
-     "uPnl": 32822.809056,
-     "entryTime": null,
-     "entrySince": 1796977877078
-    }
-   ],
-   "rankPnl": 4,
-   "rankRoi": 17,
-   "changes": {
-    "h1": {},
-    "h4": {
-     "BTC": {
-      "openedSz": 6.983569999999998,
-      "closedSz": 9.108690000000001,
-      "n": 78,
-      "lastTime": 1796979127469
-     },
-     "DOGE": {
-      "openedSz": 88342.0,
-      "closedSz": 127295.0,
-      "n": 6,
-      "lastTime": 1796978312967
-     },
-     "SOL": {
-      "openedSz": 2705.3300000000004,
-      "closedSz": 2840.0100000000007,
-      "n": 38,
-      "lastTime": 1796979149400
-     },
-     "TAO": {
-      "openedSz": 0.0,
-      "closedSz": 2.826,
-      "n": 4,
-      "lastTime": 1796978489554
-     },
-     "AVAX": {
-      "openedSz": 0.0,
-      "closedSz": 132.89,
-      "n": 1,
-      "lastTime": 1796977890731
-     },
-     "XRP": {
-      "openedSz": 27483.0,
-      "closedSz": 51663.0,
-      "n": 19,
-      "lastTime": 1796978723865
-     },
-     "ETH": {
-      "openedSz": 0.0,
-      "closedSz": 539.9029,
-      "n": 22,
-      "lastTime": 1796979092275
-     },
-     "ATOM": {
-      "openedSz": 402.01,
-      "closedSz": 503.87,
-      "n": 2,
-      "lastTime": 1796978468584
-     },
-     "BNB": {
-      "openedSz": 0.0,
-      "closedSz": 3.7030000000000003,
-      "n": 2,
-      "lastTime": 1796979146182
-     }
-    }
-   }
-  },
-  {
-   "addr": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
-   "name": null,
-   "accountValue": 28231335.071464,
-   "monthPnl": 26266277.251173,
-   "monthRoi": 0.6284210391,
-   "positions": [
-    {
-     "coin": "BTC",
-     "side": "short",
-     "szi": 231.73845,
-     "entryPx": 50469.3,
-     "notionalUsd": 10836785.13735,
-     "leverage": "25x cross",
-     "liqPx": 80021.5788032192,
-     "uPnl": 858911.340454,
-     "entryTime": null,
-     "entrySince": 1796917912850
-    },
-    {
-     "coin": "ETH",
-     "side": "short",
-     "szi": 2560.8312,
-     "entryPx": 1549.63,
-     "notionalUsd": 3727776.369528,
-     "leverage": "25x cross",
-     "liqPx": 4443.2435099791,
-     "uPnl": 240580.673105,
-     "entryTime": null,
-     "entrySince": null
-    },
-    {
-     "coin": "SOL",
-     "side": "short",
-     "szi": 125426.57,
-     "entryPx": 69.8415,
-     "notionalUsd": 7175528.64313,
-     "leverage": "20x cross",
-     "liqPx": 117.9082612593,
-     "uPnl": 1584454.501749,
-     "entryTime": null,
-     "entrySince": null
-    },
-    {
-     "coin": "AVAX",
-     "side": "long",
-     "szi": 10719.16,
-     "entryPx": 6.0067,
-     "notionalUsd": 60085.179464,
-     "leverage": "10x cross",
-     "liqPx": null,
-     "uPnl": -4302.188082,
-     "entryTime": null,
-     "entrySince": null
-    },
-    {
-     "coin": "BNB",
-     "side": "long",
-     "szi": 1369.467,
-     "entryPx": 636.228,
-     "notionalUsd": 606417.790671,
-     "leverage": "10x cross",
-     "liqPx": null,
-     "uPnl": -264876.670569,
-     "entryTime": null,
-     "entrySince": null
-    },
-    {
-     "coin": "DOGE",
-     "side": "short",
-     "szi": 620498.0,
-     "entryPx": 0.048004,
-     "notionalUsd": 29406.641216,
-     "leverage": "10x cross",
-     "liqPx": 12.0249182617,
-     "uPnl": 380.041142,
-     "entryTime": null,
-     "entrySince": null
-    },
-    {
-     "coin": "XRP",
-     "side": "short",
-     "szi": 4904258.0,
-     "entryPx": 0.864723,
-     "notionalUsd": 3825076.0271,
-     "leverage": "20x cross",
-     "liqPx": 2.3323357312,
-     "uPnl": 415753.361788,
-     "entryTime": null,
-     "entrySince": 1796942680099
-    }
-   ],
-   "rankPnl": 5,
-   "rankRoi": 15,
-   "changes": {
-    "h1": {},
-    "h4": {}
-   }
-  },
-  {
-   "addr": "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2",
-   "name": null,
-   "accountValue": 15963787.491815,
-   "monthPnl": 25744082.394565,
-   "monthRoi": 2.2860931242,
-   "positions": [
-    {
-     "coin": "BTC",
-     "side": "short",
-     "szi": 869.38585,
-     "entryPx": 78439.7,
-     "notionalUsd": 40655090.50355,
-     "leverage": "8x isolated",
-     "liqPx": 63067.9701447489,
-     "uPnl": 27539330.033763,
-     "entryTime": 1770153939588,
-     "entrySince": null
-    },
-    {
-     "coin": "ETH",
-     "side": "short",
-     "szi": 5.3755,
-     "entryPx": 2208.16,
-     "notionalUsd": 7825.061595,
-     "leverage": "10x cross",
-     "liqPx": 11228.4808116345,
-     "uPnl": 4044.909085,
-     "entryTime": 1772826873235,
-     "entrySince": null
-    }
-   ],
-   "rankPnl": 6,
-   "rankRoi": 4,
+   "rankRoi": 11,
    "changes": {
     "h1": {},
     "h4": {}
@@ -692,37 +376,341 @@
   {
    "addr": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
    "name": null,
-   "accountValue": 21341502.768851,
-   "monthPnl": 25658811.563388,
-   "monthRoi": 0.7721380264,
+   "accountValue": 20507282.309971,
+   "monthPnl": 26260586.256055,
+   "monthRoi": 0.8008676673,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
-     "szi": 380.79127,
+     "szi": 237.73289,
      "entryPx": 70691.2,
-     "notionalUsd": 17806942.15901,
+     "notionalUsd": 11298493.33014,
      "leverage": "20x cross",
-     "liqPx": 67864.3356806596,
-     "uPnl": 9111662.622832,
+     "liqPx": 76765.9457936932,
+     "uPnl": 5507138.031249,
      "entryTime": null,
-     "entrySince": 1795463244747
+     "entrySince": 1795602495017
     },
     {
      "coin": "ETH",
      "side": "short",
      "szi": 15.3093,
      "entryPx": 2557.68,
-     "notionalUsd": 22285.594917,
+     "notionalUsd": 22314.83568,
      "leverage": "20x cross",
-     "liqPx": 522454.1698226363,
-     "uPnl": 16870.774054,
+     "liqPx": 452176.0744163838,
+     "uPnl": 16841.533291,
      "entryTime": null,
      "entrySince": null
     }
    ],
+   "rankPnl": 4,
+   "rankRoi": 15,
+   "changes": {
+    "h1": {},
+    "h4": {}
+   }
+  },
+  {
+   "addr": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+   "name": null,
+   "accountValue": 27126683.506961,
+   "monthPnl": 26254253.803454,
+   "monthRoi": 0.6450616027,
+   "positions": [
+    {
+     "coin": "BTC",
+     "side": "short",
+     "szi": 256.97829,
+     "entryPx": 49481.9,
+     "notionalUsd": 12213150.21054,
+     "leverage": "25x cross",
+     "liqPx": 68916.6086983428,
+     "uPnl": 502631.448092,
+     "entryTime": null,
+     "entrySince": 1796952660943
+    },
+    {
+     "coin": "ETH",
+     "side": "short",
+     "szi": 2170.7337,
+     "entryPx": 1549.63,
+     "notionalUsd": 3164061.44112,
+     "leverage": "25x cross",
+     "liqPx": 3971.2678446133,
+     "uPnl": 199786.346295,
+     "entryTime": null,
+     "entrySince": null
+    },
+    {
+     "coin": "SOL",
+     "side": "short",
+     "szi": 129284.99,
+     "entryPx": 69.3096,
+     "notionalUsd": 7455736.08831,
+     "leverage": "20x cross",
+     "liqPx": 99.6683566976,
+     "uPnl": 1504964.900556,
+     "entryTime": null,
+     "entrySince": null
+    },
+    {
+     "coin": "AVAX",
+     "side": "long",
+     "szi": 11769.16,
+     "entryPx": 5.9698,
+     "notionalUsd": 67902.16862,
+     "leverage": "10x cross",
+     "liqPx": null,
+     "uPnl": -2357.638926,
+     "entryTime": null,
+     "entrySince": null
+    },
+    {
+     "coin": "BNB",
+     "side": "long",
+     "szi": 1365.467,
+     "entryPx": 635.642,
+     "notionalUsd": 611359.174443,
+     "leverage": "10x cross",
+     "liqPx": null,
+     "uPnl": -256590.30316,
+     "entryTime": null,
+     "entrySince": null
+    },
+    {
+     "coin": "DOGE",
+     "side": "short",
+     "szi": 636375.0,
+     "entryPx": 0.047765,
+     "notionalUsd": 30377.360625,
+     "leverage": "10x cross",
+     "liqPx": 8.3771058912,
+     "uPnl": 19.625288,
+     "entryTime": null,
+     "entrySince": null
+    },
+    {
+     "coin": "XRP",
+     "side": "short",
+     "szi": 4964405.0,
+     "entryPx": 0.860763,
+     "notionalUsd": 3866278.614,
+     "leverage": "20x cross",
+     "liqPx": 1.8725637865,
+     "uPnl": 406898.401547,
+     "entryTime": null,
+     "entrySince": 1796952556984
+    }
+   ],
+   "rankPnl": 5,
+   "rankRoi": 17,
+   "changes": {
+    "h1": {},
+    "h4": {}
+   }
+  },
+  {
+   "addr": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+   "name": null,
+   "accountValue": 80776843.98023202,
+   "monthPnl": 25525178.759978004,
+   "monthRoi": 0.5441729792,
+   "positions": [
+    {
+     "coin": "BTC",
+     "side": "short",
+     "szi": 796.66411,
+     "entryPx": 46903.6,
+     "notionalUsd": 37862258.49186,
+     "leverage": "20x cross",
+     "liqPx": 81075.0098791922,
+     "uPnl": -495836.171801,
+     "entryTime": null,
+     "entrySince": 1797034629449
+    },
+    {
+     "coin": "ETH",
+     "side": "short",
+     "szi": 11835.6941,
+     "entryPx": 1446.3,
+     "notionalUsd": 17251707.72016,
+     "leverage": "15x cross",
+     "liqPx": 3699.189522848,
+     "uPnl": -133715.055929,
+     "entryTime": null,
+     "entrySince": 1797034660638
+    },
+    {
+     "coin": "ATOM",
+     "side": "long",
+     "szi": 119281.95,
+     "entryPx": 0.9867,
+     "notionalUsd": 119496.65751,
+     "leverage": "5x cross",
+     "liqPx": null,
+     "uPnl": 1790.674026,
+     "entryTime": null,
+     "entrySince": 1797034667599
+    },
+    {
+     "coin": "SOL",
+     "side": "short",
+     "szi": 271455.51,
+     "entryPx": 58.3963,
+     "notionalUsd": 15654567.80619,
+     "leverage": "20x cross",
+     "liqPx": 154.9274771267,
+     "uPnl": 197438.474283,
+     "entryTime": null,
+     "entrySince": 1797034572505
+    },
+    {
+     "coin": "AVAX",
+     "side": "short",
+     "szi": 15696.73,
+     "entryPx": 5.7195,
+     "notionalUsd": 90562.283735,
+     "leverage": "10x cross",
+     "liqPx": 1630.7087032498,
+     "uPnl": -784.466796,
+     "entryTime": null,
+     "entrySince": 1797034893510
+    },
+    {
+     "coin": "BNB",
+     "side": "long",
+     "szi": 585.915,
+     "entryPx": 447.808,
+     "notionalUsd": 262331.137035,
+     "leverage": "5x cross",
+     "liqPx": null,
+     "uPnl": -46.556206,
+     "entryTime": null,
+     "entrySince": null
+    },
+    {
+     "coin": "DOGE",
+     "side": "short",
+     "szi": 26075048.0,
+     "entryPx": 0.048349,
+     "notionalUsd": 1244692.41628,
+     "leverage": "10x cross",
+     "liqPx": 1.0239085234,
+     "uPnl": 16023.949732,
+     "entryTime": null,
+     "entrySince": 1797034594156
+    },
+    {
+     "coin": "XRP",
+     "side": "short",
+     "szi": 662702.0,
+     "entryPx": 0.772884,
+     "notionalUsd": 516112.3176,
+     "leverage": "10x cross",
+     "liqPx": 40.6177464801,
+     "uPnl": -3920.022617,
+     "entryTime": null,
+     "entrySince": 1797034662500
+    },
+    {
+     "coin": "TAO",
+     "side": "short",
+     "szi": 2627.503,
+     "entryPx": 153.292,
+     "notionalUsd": 385848.81555,
+     "leverage": "5x cross",
+     "liqPx": 9509.8297941924,
+     "uPnl": 16928.178094,
+     "entryTime": null,
+     "entrySince": null
+    }
+   ],
+   "rankPnl": 6,
+   "rankRoi": 21,
+   "changes": {
+    "h1": {},
+    "h4": {
+     "SOL": {
+      "openedSz": 3237.2900000000004,
+      "closedSz": 377.09,
+      "n": 76,
+      "lastTime": 1797035502126
+     },
+     "DOGE": {
+      "openedSz": 1306.0,
+      "closedSz": 12635.0,
+      "n": 3,
+      "lastTime": 1797035481680
+     },
+     "BTC": {
+      "openedSz": 32.13112,
+      "closedSz": 0.0,
+      "n": 170,
+      "lastTime": 1797035502940
+     },
+     "ETH": {
+      "openedSz": 192.2325,
+      "closedSz": 2.6047,
+      "n": 37,
+      "lastTime": 1797035241764
+     },
+     "XRP": {
+      "openedSz": 12890.0,
+      "closedSz": 7996.0,
+      "n": 16,
+      "lastTime": 1797035449218
+     },
+     "ATOM": {
+      "openedSz": 0.0,
+      "closedSz": 1798.3000000000002,
+      "n": 20,
+      "lastTime": 1797035486316
+     },
+     "AVAX": {
+      "openedSz": 215.64,
+      "closedSz": 0.0,
+      "n": 1,
+      "lastTime": 1797034893510
+     }
+    }
+   }
+  },
+  {
+   "addr": "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2",
+   "name": null,
+   "accountValue": 12118823.775593,
+   "monthPnl": 24634437.180294,
+   "monthRoi": 2.2300195691,
+   "positions": [
+    {
+     "coin": "BTC",
+     "side": "short",
+     "szi": 1069.58775,
+     "entryPx": 72482.3,
+     "notionalUsd": 50833227.4065,
+     "leverage": "8x isolated",
+     "liqPx": 57109.1827984883,
+     "uPnl": 26693016.641323,
+     "entryTime": 1770153939588,
+     "entrySince": null
+    },
+    {
+     "coin": "ETH",
+     "side": "short",
+     "szi": 5.3755,
+     "entryPx": 2208.16,
+     "notionalUsd": 7835.3288,
+     "leverage": "10x cross",
+     "liqPx": 54554.8110782216,
+     "uPnl": 4034.64188,
+     "entryTime": 1772826873235,
+     "entrySince": null
+    }
+   ],
    "rankPnl": 7,
-   "rankRoi": 12,
+   "rankRoi": 4,
    "changes": {
     "h1": {},
     "h4": {}
@@ -731,67 +719,67 @@
   {
    "addr": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
    "name": null,
-   "accountValue": 16903147.439758,
-   "monthPnl": 19783514.82443,
-   "monthRoi": 1.1423213264,
+   "accountValue": 14186137.926024,
+   "monthPnl": 19238141.922310002,
+   "monthRoi": 1.3574026536,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
-     "szi": 491.7818,
-     "entryPx": 62454.6,
-     "notionalUsd": 22997192.3134,
+     "szi": 492.65314,
+     "entryPx": 62368.3,
+     "notionalUsd": 23413833.13164,
      "leverage": "40x cross",
-     "liqPx": 74047.7627421183,
-     "uPnl": 7716883.944829,
+     "liqPx": 69879.7499967324,
+     "uPnl": 7312151.06596,
      "entryTime": null,
      "entrySince": 1796291772482
     },
     {
      "coin": "ETH",
      "side": "short",
-     "szi": 9127.4373,
-     "entryPx": 2184.81,
-     "notionalUsd": 13286719.203237,
+     "szi": 9115.898,
+     "entryPx": 2183.24,
+     "notionalUsd": 13287332.9248,
      "leverage": "25x cross",
-     "liqPx": 2914.9700180836,
-     "uPnl": 6655064.597094,
+     "liqPx": 2656.7873751606,
+     "uPnl": 6614861.001678,
      "entryTime": null,
      "entrySince": 1796292038591
     },
     {
      "coin": "SOL",
      "side": "short",
-     "szi": 74046.9,
-     "entryPx": 80.878,
-     "notionalUsd": 4236149.1021,
+     "szi": 75145.68,
+     "entryPx": 79.9489,
+     "notionalUsd": 4333576.21992,
      "leverage": "20x cross",
-     "liqPx": 236.2106025185,
-     "uPnl": 1752621.816022,
+     "liqPx": 202.4324059116,
+     "uPnl": 1674243.749316,
      "entryTime": null,
      "entrySince": 1796291781788
     },
     {
      "coin": "DOGE",
      "side": "short",
-     "szi": 21259545.0,
-     "entryPx": 0.07209,
-     "notionalUsd": 1007532.35664,
+     "szi": 21426481.0,
+     "entryPx": 0.071384,
+     "notionalUsd": 1022793.070535,
      "leverage": "10x cross",
-     "liqPx": 0.6560094516,
-     "uPnl": 525069.587463,
+     "liqPx": 0.5433523798,
+     "uPnl": 506717.432562,
      "entryTime": null,
      "entrySince": 1796291962232
     },
     {
      "coin": "XRP",
      "side": "short",
-     "szi": 2309086.0,
-     "entryPx": 1.040482,
-     "notionalUsd": 1800971.6257,
+     "szi": 2341820.0,
+     "entryPx": 1.034479,
+     "notionalUsd": 1823809.416,
      "leverage": "20x cross",
-     "liqPx": 6.5201059585,
-     "uPnl": 601591.240484,
+     "liqPx": 5.4240522296,
+     "uPnl": 598754.773151,
      "entryTime": null,
      "entrySince": 1796292067088
     }
@@ -806,19 +794,19 @@
   {
    "addr": "0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb",
    "name": null,
-   "accountValue": 27025579.520175997,
-   "monthPnl": 19363220.71933,
-   "monthRoi": 0.4216316023,
+   "accountValue": 26526611.239042997,
+   "monthPnl": 19105459.293045,
+   "monthRoi": 0.4182154521,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
      "szi": 200.0,
      "entryPx": 50742.6,
-     "notionalUsd": 9352600.0,
+     "notionalUsd": 9505200.0,
      "leverage": "40x cross",
-     "liqPx": 173526.6680177185,
-     "uPnl": 795926.60761,
+     "liqPx": 170903.5402147309,
+     "uPnl": 643326.60761,
      "entryTime": 1796828468916,
      "entrySince": null
     },
@@ -827,16 +815,16 @@
      "side": "short",
      "szi": 30000.0,
      "entryPx": 2283.23,
-     "notionalUsd": 43670700.0,
+     "notionalUsd": 43728000.0,
      "leverage": "20x cross",
-     "liqPx": 2294.5672148231,
-     "uPnl": 24826233.42649,
+     "liqPx": 2274.0690161269,
+     "uPnl": 24768933.42649,
      "entryTime": 1793346567955,
      "entrySince": null
     }
    ],
    "rankPnl": 9,
-   "rankRoi": 20,
+   "rankRoi": 23,
    "changes": {
     "h1": {},
     "h4": {}
@@ -845,25 +833,25 @@
   {
    "addr": "0x484bc1608211d0604bf70bae72792a56884562f8",
    "name": null,
-   "accountValue": 36148737.75602,
-   "monthPnl": 17016291.056079004,
-   "monthRoi": 2.6411899805,
+   "accountValue": 31509768.281604,
+   "monthPnl": 15289494.859035999,
+   "monthRoi": 2.4432003329,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
      "szi": 14.31005,
      "entryPx": 76875.0,
-     "notionalUsd": 669180.86815,
+     "notionalUsd": 680099.4363,
      "leverage": "5x cross",
-     "liqPx": 114041.3376697832,
-     "uPnl": 430904.294639,
+     "liqPx": 114048.5785730576,
+     "uPnl": 419985.726489,
      "entryTime": null,
      "entrySince": null
     }
    ],
    "rankPnl": 10,
-   "rankRoi": 2,
+   "rankRoi": 3,
    "changes": {
     "h1": {},
     "h4": {}
@@ -872,135 +860,135 @@
   {
    "addr": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
    "name": null,
-   "accountValue": 103424574.457817,
-   "monthPnl": 15141990.2596,
-   "monthRoi": 0.1427480945,
+   "accountValue": 99155908.30949096,
+   "monthPnl": 13073416.458528,
+   "monthRoi": 0.1258611725,
    "positions": [
     {
      "coin": "BTC",
-     "side": "long",
-     "szi": 5.61389,
-     "entryPx": 46778.4,
-     "notionalUsd": 262522.33807,
+     "side": "short",
+     "szi": 3.28376,
+     "entryPx": 47497.7,
+     "notionalUsd": 156063.97776,
      "leverage": "3x cross",
-     "liqPx": null,
-     "uPnl": -86.723169,
+     "liqPx": 168791.2124345864,
+     "uPnl": -92.901305,
      "entryTime": null,
-     "entrySince": 1796974444532
+     "entrySince": 1797031270059
     },
     {
      "coin": "ETH",
      "side": "long",
-     "szi": 58.9509,
-     "entryPx": 1456.03,
-     "notionalUsd": 85814.235621,
+     "szi": 50.294,
+     "entryPx": 1455.29,
+     "notionalUsd": 73308.5344,
      "leverage": "3x cross",
      "liqPx": null,
-     "uPnl": -20.600124,
-     "entryTime": 1796975043632,
-     "entrySince": null
+     "uPnl": 116.02936,
+     "entryTime": null,
+     "entrySince": 1797031256436
     },
     {
      "coin": "SOL",
      "side": "long",
-     "szi": 633.29,
-     "entryPx": 57.3027,
-     "notionalUsd": 36229.88761,
+     "szi": 4.57,
+     "entryPx": 57.688,
+     "notionalUsd": 263.54733,
      "leverage": "3x cross",
      "liqPx": null,
-     "uPnl": -59.363159,
+     "uPnl": -0.08683,
      "entryTime": null,
-     "entrySince": 1796974444316
+     "entrySince": 1797031269528
     },
     {
      "coin": "BNB",
      "side": "short",
-     "szi": 1.947,
-     "entryPx": 443.375,
-     "notionalUsd": 862.156911,
+     "szi": 0.398,
+     "entryPx": 447.408,
+     "notionalUsd": 178.196142,
      "leverage": "3x cross",
-     "liqPx": 197736.1328407562,
-     "uPnl": 1.09474,
+     "liqPx": 965232.1921703756,
+     "uPnl": -0.12768,
      "entryTime": null,
-     "entrySince": 1796974851782
+     "entrySince": 1797031684191
     },
     {
      "coin": "DOGE",
      "side": "short",
      "szi": 297.0,
      "entryPx": 0.078685,
-     "notionalUsd": 14.075424,
+     "notionalUsd": 14.177295,
      "leverage": "3x cross",
-     "liqPx": 1293.4147109572,
-     "uPnl": 9.294021,
+     "liqPx": 1292.9238842969,
+     "uPnl": 9.19215,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "XRP",
-     "side": "long",
-     "szi": 5347.0,
-     "entryPx": 0.781311,
-     "notionalUsd": 4170.39265,
+     "side": "short",
+     "szi": 1253.0,
+     "entryPx": 0.777692,
+     "notionalUsd": 975.8364,
      "leverage": "3x cross",
-     "liqPx": null,
-     "uPnl": -7.281819,
-     "entryTime": null,
-     "entrySince": 1796974446612
+     "liqPx": 314.7051248469,
+     "uPnl": -1.387162,
+     "entryTime": 1797032127177,
+     "entrySince": null
     },
     {
      "coin": "TAO",
      "side": "short",
-     "szi": 7.214,
-     "entryPx": 144.108,
-     "notionalUsd": 1035.85826,
+     "szi": 8.885,
+     "entryPx": 146.218,
+     "notionalUsd": 1304.76225,
      "leverage": "3x cross",
-     "liqPx": 50971.0969205081,
-     "uPnl": 3.73771,
+     "liqPx": 41399.5667502942,
+     "uPnl": -5.613804,
      "entryTime": null,
-     "entrySince": 1796974463326
+     "entrySince": 1797031522127
     }
    ],
    "rankPnl": 11,
-   "rankRoi": 28,
+   "rankRoi": 31,
    "changes": {
     "h1": {},
     "h4": {
      "SOL": {
-      "openedSz": 2965.100000000002,
-      "closedSz": 2852.8000000000006,
-      "n": 151,
-      "lastTime": 1796975362786
-     },
-     "BTC": {
-      "openedSz": 22.056159999999988,
-      "closedSz": 20.982879999999998,
-      "n": 376,
-      "lastTime": 1796975364733
+      "openedSz": 1087.66,
+      "closedSz": 946.72,
+      "n": 36,
+      "lastTime": 1797033521955
      },
      "XRP": {
-      "openedSz": 19433.0,
-      "closedSz": 22837.0,
-      "n": 68,
-      "lastTime": 1796975359546
-     },
-     "TAO": {
-      "openedSz": 28.924,
-      "closedSz": 28.323000000000004,
-      "n": 47,
-      "lastTime": 1796975364135
-     },
-     "ETH": {
-      "openedSz": 215.33980000000003,
-      "closedSz": 178.02619999999987,
-      "n": 207,
-      "lastTime": 1796975359620
+      "openedSz": 6654.0,
+      "closedSz": 2139.0,
+      "n": 19,
+      "lastTime": 1797033444337
      },
      "BNB": {
-      "openedSz": 1.4989999999999999,
-      "closedSz": 0.8200000000000002,
-      "n": 11,
-      "lastTime": 1796975334648
+      "openedSz": 0.139,
+      "closedSz": 1.312,
+      "n": 7,
+      "lastTime": 1797033469642
+     },
+     "BTC": {
+      "openedSz": 17.16159,
+      "closedSz": 9.562109999999999,
+      "n": 348,
+      "lastTime": 1797033510431
+     },
+     "TAO": {
+      "openedSz": 2.292,
+      "closedSz": 1.425,
+      "n": 7,
+      "lastTime": 1797033492024
+     },
+     "ETH": {
+      "openedSz": 22.469899999999996,
+      "closedSz": 28.946099999999998,
+      "n": 24,
+      "lastTime": 1797033293315
      }
     }
    }
@@ -1008,19 +996,19 @@
   {
    "addr": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
    "name": null,
-   "accountValue": 35224859.302181,
-   "monthPnl": 13303862.548759,
-   "monthRoi": 0.7541040247,
+   "accountValue": 35109265.126411,
+   "monthPnl": 12993409.234004,
+   "monthRoi": 0.7298728109,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
      "szi": 20.00538,
      "entryPx": 78955.4,
-     "notionalUsd": 935511.58494,
+     "notionalUsd": 950775.68988,
      "leverage": "20x cross",
-     "liqPx": 1502161.3929297465,
-     "uPnl": 644021.555795,
+     "liqPx": 1495416.7701229108,
+     "uPnl": 628757.450855,
      "entryTime": null,
      "entrySince": null
     },
@@ -1029,28 +1017,28 @@
      "side": "short",
      "szi": 3999.6902,
      "entryPx": 2480.32,
-     "notionalUsd": 5822309.027238,
+     "notionalUsd": 5829948.43552,
      "leverage": "20x cross",
-     "liqPx": 8681.6774408948,
-     "uPnl": 4098227.524892,
+     "liqPx": 8646.312431951,
+     "uPnl": 4090588.11661,
      "entryTime": null,
      "entrySince": null
     },
     {
      "coin": "SOL",
      "side": "short",
-     "szi": 295000.19,
+     "szi": 270000.19,
      "entryPx": 96.1897,
-     "notionalUsd": 16876665.86971,
+     "notionalUsd": 15570640.95711,
      "leverage": "20x cross",
-     "liqPx": 154.7029277016,
-     "uPnl": 11499342.63267,
+     "liqPx": 163.6406512376,
+     "uPnl": 10400622.61064,
      "entryTime": null,
      "entrySince": 1791462035536
     }
    ],
    "rankPnl": 12,
-   "rankRoi": 13,
+   "rankRoi": 16,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1059,31 +1047,31 @@
   {
    "addr": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
    "name": null,
-   "accountValue": 38234308.195999004,
-   "monthPnl": 11240187.808464,
-   "monthRoi": 0.4747914066,
+   "accountValue": 38531080.575244,
+   "monthPnl": 12552817.368949,
+   "monthRoi": 0.555505692,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
-     "szi": 0.51786,
+     "szi": 0.05286,
      "entryPx": 47926.5,
-     "notionalUsd": 24216.68718,
+     "notionalUsd": 2512.22436,
      "leverage": "40x cross",
-     "liqPx": 17978381.868937362,
-     "uPnl": 602.561539,
+     "liqPx": 173816184.36441943,
+     "uPnl": 21.173638,
      "entryTime": null,
-     "entrySince": 1796715427247
+     "entrySince": 1796745875375
     },
     {
      "coin": "ETH",
      "side": "short",
      "szi": 299.3689,
      "entryPx": 2174.51,
-     "notionalUsd": 435788.314041,
+     "notionalUsd": 436360.10864,
      "leverage": "25x cross",
-     "liqPx": 32246.4242232904,
-     "uPnl": 215192.544328,
+     "liqPx": 31914.5763001801,
+     "uPnl": 214620.749729,
      "entryTime": null,
      "entrySince": null
     },
@@ -1092,10 +1080,10 @@
      "side": "short",
      "szi": 54.795,
      "entryPx": 709.971,
-     "notionalUsd": 24263.938335,
+     "notionalUsd": 24533.310555,
      "leverage": "10x cross",
-     "liqPx": 158900.0511752566,
-     "uPnl": 14638.967075,
+     "liqPx": 157213.8947355847,
+     "uPnl": 14369.594855,
      "entryTime": null,
      "entrySince": null
     },
@@ -1104,10 +1092,10 @@
      "side": "long",
      "szi": 288019.0,
      "entryPx": 0.092738,
-     "notionalUsd": 13649.796448,
+     "notionalUsd": 13748.586965,
      "leverage": "10x cross",
      "liqPx": null,
-     "uPnl": -13060.740699,
+     "uPnl": -12961.950182,
      "entryTime": null,
      "entrySince": null
     },
@@ -1116,10 +1104,10 @@
      "side": "long",
      "szi": 26268.0,
      "entryPx": 1.452786,
-     "notionalUsd": 20487.7266,
+     "notionalUsd": 20457.5184,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": -17674.072,
+     "uPnl": -17704.2802,
      "entryTime": null,
      "entrySince": null
     },
@@ -1128,16 +1116,16 @@
      "side": "short",
      "szi": 23.539,
      "entryPx": 271.482,
-     "notionalUsd": 3379.96501,
+     "notionalUsd": 3456.70215,
      "leverage": "5x cross",
-     "liqPx": 363260.2744699512,
-     "uPnl": 3010.467678,
+     "liqPx": 359327.510418802,
+     "uPnl": 2933.730538,
      "entryTime": null,
      "entrySince": null
     }
    ],
    "rankPnl": 13,
-   "rankRoi": 18,
+   "rankRoi": 20,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1146,61 +1134,61 @@
   {
    "addr": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
    "name": null,
-   "accountValue": 79353906.870632,
-   "monthPnl": 10778830.100777,
-   "monthRoi": 0.1350427039,
+   "accountValue": 68924766.27672,
+   "monthPnl": 10339847.123967,
+   "monthRoi": 0.1295410779,
    "positions": [
     {
      "coin": "BTC",
-     "side": "long",
-     "szi": 36.36628,
-     "entryPx": 46907.2,
-     "notionalUsd": 1700596.35164,
+     "side": "short",
+     "szi": 106.29724,
+     "entryPx": 47303.3,
+     "notionalUsd": 5051882.62824,
      "leverage": "20x cross",
-     "liqPx": null,
-     "uPnl": -5245.9448,
+     "liqPx": 248972.7435207765,
+     "uPnl": -23664.58218,
      "entryTime": null,
-     "entrySince": 1796945909441
+     "entrySince": 1797003881912
     },
     {
      "coin": "ETH",
      "side": "short",
-     "szi": 915.349,
-     "entryPx": 1443.87,
-     "notionalUsd": 1332464.38581,
+     "szi": 2270.5575,
+     "entryPx": 1438.74,
+     "notionalUsd": 3309564.612,
      "leverage": "20x cross",
-     "liqPx": 35687.9982522481,
-     "uPnl": -10815.034711,
+     "liqPx": 10819.0817513989,
+     "uPnl": -42818.547549,
      "entryTime": null,
-     "entrySince": 1796945813575
+     "entrySince": 1797004405304
     },
     {
      "coin": "SOL",
      "side": "long",
-     "szi": 15351.91,
-     "entryPx": 56.941,
-     "notionalUsd": 878267.41919,
+     "szi": 20645.57,
+     "entryPx": 56.8227,
+     "notionalUsd": 1190609.37633,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": 4114.02217,
+     "uPnl": 17471.628435,
      "entryTime": null,
-     "entrySince": 1796945866221
+     "entrySince": 1797004352769
     },
     {
      "coin": "XRP",
      "side": "long",
-     "szi": 6630327.0,
-     "entryPx": 0.897765,
-     "notionalUsd": 5171323.54365,
+     "szi": 6945404.0,
+     "entryPx": 0.891916,
+     "notionalUsd": 5409080.6352,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": -781157.035671,
+     "uPnl": -785637.040822,
      "entryTime": null,
-     "entrySince": 1796946889512
+     "entrySince": null
     }
    ],
    "rankPnl": 14,
-   "rankRoi": 29,
+   "rankRoi": 30,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1209,31 +1197,31 @@
   {
    "addr": "0x856c35038594767646266bc7fd68dc26480e910d",
    "name": null,
-   "accountValue": 53703353.15429401,
-   "monthPnl": 10354239.910579998,
-   "monthRoi": 0.2017652504,
+   "accountValue": 54214180.31420599,
+   "monthPnl": 8791169.504710998,
+   "monthRoi": 0.1650011333,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
      "szi": 18.50345,
      "entryPx": 66490.6,
-     "notionalUsd": 865276.83235,
+     "notionalUsd": 879394.9647,
      "leverage": "20x cross",
-     "liqPx": 115134.579000853,
-     "uPnl": 365028.8401,
+     "liqPx": 112546.4866115158,
+     "uPnl": 350910.70775,
      "entryTime": null,
-     "entrySince": 1792740606551
+     "entrySince": 1793950207514
     },
     {
      "coin": "ETH",
      "side": "short",
      "szi": 28.3584,
      "entryPx": 1676.34,
-     "notionalUsd": 41281.039296,
+     "notionalUsd": 41335.20384,
      "leverage": "20x cross",
-     "liqPx": 45739.1408774756,
-     "uPnl": 6257.420474,
+     "liqPx": 43570.5885687707,
+     "uPnl": 6203.25593,
      "entryTime": null,
      "entrySince": null
     },
@@ -1242,10 +1230,10 @@
      "side": "long",
      "szi": 827.66,
      "entryPx": 80.9431,
-     "notionalUsd": 47349.60094,
+     "notionalUsd": 47730.32454,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": -19643.79455,
+     "uPnl": -19263.07095,
      "entryTime": null,
      "entrySince": null
     },
@@ -1254,10 +1242,10 @@
      "side": "short",
      "szi": 295.806,
      "entryPx": 579.952,
-     "notionalUsd": 130986.742278,
+     "notionalUsd": 132440.924574,
      "leverage": "5x cross",
-     "liqPx": 4566.8929379487,
-     "uPnl": 40566.705582,
+     "liqPx": 4369.6756379004,
+     "uPnl": 39112.523286,
      "entryTime": null,
      "entrySince": null
     },
@@ -1266,10 +1254,10 @@
      "side": "short",
      "szi": 85.0,
      "entryPx": 0.090679,
-     "notionalUsd": 4.02832,
+     "notionalUsd": 4.057475,
      "leverage": "10x cross",
-     "liqPx": 14352.1366875966,
-     "uPnl": 3.679395,
+     "liqPx": 13648.6988781849,
+     "uPnl": 3.65024,
      "entryTime": null,
      "entrySince": null
     },
@@ -1278,10 +1266,10 @@
      "side": "short",
      "szi": 298.0,
      "entryPx": 1.081744,
-     "notionalUsd": 232.4251,
+     "notionalUsd": 232.0824,
      "leverage": "10x cross",
-     "liqPx": 4194.3434452742,
-     "uPnl": 89.93489,
+     "liqPx": 3988.803401506,
+     "uPnl": 90.27759,
      "entryTime": null,
      "entrySince": null
     },
@@ -1290,16 +1278,16 @@
      "side": "long",
      "szi": 147.359,
      "entryPx": 244.396,
-     "notionalUsd": 21159.27881,
+     "notionalUsd": 21639.66915,
      "leverage": "5x cross",
      "liqPx": null,
-     "uPnl": -14854.80659,
+     "uPnl": -14374.41625,
      "entryTime": null,
      "entrySince": null
     }
    ],
    "rankPnl": 15,
-   "rankRoi": 27,
+   "rankRoi": 29,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1308,20 +1296,20 @@
   {
    "addr": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
    "name": null,
-   "accountValue": 32612034.951851003,
-   "monthPnl": 6896142.82128,
-   "monthRoi": 0.2942295319,
+   "accountValue": 32752341.461200003,
+   "monthPnl": 7141033.647743001,
+   "monthRoi": 0.3144803747,
    "positions": [
     {
-     "coin": "ETH",
+     "coin": "BTC",
      "side": "long",
-     "szi": 0.0063,
-     "entryPx": 1458.1,
-     "notionalUsd": 9.170847,
-     "leverage": "25x cross",
+     "szi": 1.90124,
+     "entryPx": 47477.3,
+     "notionalUsd": 90358.33224,
+     "leverage": "40x cross",
      "liqPx": null,
-     "uPnl": -0.015183,
-     "entryTime": 1796925900371,
+     "uPnl": 92.510987,
+     "entryTime": 1796958033442,
      "entrySince": null
     }
    ],
@@ -1333,33 +1321,60 @@
    }
   },
   {
+   "addr": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+   "name": null,
+   "accountValue": 21201562.032048,
+   "monthPnl": 6701563.232048,
+   "monthRoi": 0.4621768129,
+   "positions": [
+    {
+     "coin": "BTC",
+     "side": "long",
+     "szi": 1479.59476,
+     "entryPx": 42926.3,
+     "notionalUsd": 70319220.56376,
+     "leverage": "20x cross",
+     "liqPx": 33583.0779042729,
+     "uPnl": 6805585.49261,
+     "entryTime": 1796481596646,
+     "entrySince": null
+    }
+   ],
+   "rankPnl": 17,
+   "rankRoi": 22,
+   "changes": {
+    "h1": {},
+    "h4": {}
+   }
+  },
+  {
    "addr": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
    "name": null,
-   "accountValue": 12088555.697259,
-   "monthPnl": 6064199.404736,
-   "monthRoi": 2.3023808419,
+   "accountValue": 11805591.819217,
+   "monthPnl": 5961974.271959,
+   "monthRoi": 2.471163806,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
      "szi": 233.96719,
      "entryPx": 50525.4,
-     "notionalUsd": 10941007.70597,
+     "notionalUsd": 11119524.67194,
      "leverage": "25x cross",
-     "liqPx": 69836.9488092057,
-     "uPnl": 880291.012506,
+     "liqPx": 71397.8162214271,
+     "uPnl": 701774.046536,
      "entryTime": null,
      "entrySince": 1794939376824
     },
     {
      "coin": "ETH",
      "side": "short",
-     "szi": 7000.5462,
+     "szi": 5000.0,
      "entryPx": 1444.58,
-     "notionalUsd": 10190625.097878,
+     "notionalUsd": 7288000.0,
      "leverage": "25x cross",
-     "liqPx": 2221.1805222711,
-     "uPnl": -77709.842408,
+     "liqPx": 2566.4307908908,
+     "uPnl": -65052.699541,
      "entryTime": 1795273015872,
      "entrySince": null
     },
@@ -1368,10 +1383,10 @@
      "side": "long",
      "szi": 55436.7,
      "entryPx": 69.2831,
-     "notionalUsd": 3171478.1703,
+     "notionalUsd": 3196979.0523,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": -669352.5372,
+     "uPnl": -643851.6552,
      "entryTime": null,
      "entrySince": null
     },
@@ -1380,70 +1395,43 @@
      "side": "short",
      "szi": 4999993.0,
      "entryPx": 0.779478,
-     "notionalUsd": 3899744.54035,
+     "notionalUsd": 3893994.5484,
      "leverage": "20x cross",
-     "liqPx": 1.8464936985,
-     "uPnl": -2357.10119,
+     "liqPx": 1.882223405,
+     "uPnl": 3392.89076,
      "entryTime": null,
      "entrySince": null
     }
    ],
-   "rankPnl": 17,
-   "rankRoi": 3,
-   "changes": {
-    "h1": {},
-    "h4": {}
-   }
-  },
-  {
-   "addr": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
-   "name": null,
-   "accountValue": 19872624.324158,
-   "monthPnl": 5372625.524158,
-   "monthRoi": 0.3705259289,
-   "positions": [
-    {
-     "coin": "BTC",
-     "side": "long",
-     "szi": 1479.59476,
-     "entryPx": 42926.3,
-     "notionalUsd": 69190289.76188,
-     "leverage": "20x cross",
-     "liqPx": 33575.7672372325,
-     "uPnl": 5676654.69073,
-     "entryTime": 1796481596646,
-     "entrySince": null
-    }
-   ],
    "rankPnl": 18,
-   "rankRoi": 22,
+   "rankRoi": 2,
    "changes": {
     "h1": {},
     "h4": {}
    }
   },
   {
-   "addr": "0x8f3c142fb2126d855ad1ef6c13376c7a687d33a6",
+   "addr": "0x519c721de735f7c9e6146d167852e60d60496a47",
    "name": null,
-   "accountValue": 16239015.107348999,
-   "monthPnl": 5200082.389568,
-   "monthRoi": 3.4744386497,
+   "accountValue": 25857734.350505,
+   "monthPnl": 5572748.060486,
+   "monthRoi": 0.6346135014,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
-     "szi": 1e-05,
-     "entryPx": 76909.9,
-     "notionalUsd": 0.46763,
+     "szi": 125.0,
+     "entryPx": 44934.9,
+     "notionalUsd": 5940750.0,
      "leverage": "20x cross",
-     "liqPx": 13445148.641975308,
-     "uPnl": 0.301469,
-     "entryTime": 1793674134210,
+     "liqPx": 233873.1096069768,
+     "uPnl": -323877.976566,
+     "entryTime": null,
      "entrySince": null
     }
    ],
    "rankPnl": 19,
-   "rankRoi": 1,
+   "rankRoi": 19,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1452,25 +1440,106 @@
   {
    "addr": "0xd1dd6d99c5fb5d31ff52eacce5046c7158859e85",
    "name": null,
-   "accountValue": 11104118.575060999,
-   "monthPnl": 5091861.792573,
-   "monthRoi": 0.5870488024,
+   "accountValue": 10597851.893511,
+   "monthPnl": 5180217.993213,
+   "monthRoi": 0.6412893103,
    "positions": [
     {
      "coin": "ETH",
      "side": "short",
-     "szi": 302.8905,
-     "entryPx": 1456.98,
-     "notionalUsd": 440914.671945,
-     "leverage": "2x cross",
-     "liqPx": 32964.0480613958,
-     "uPnl": 390.891555,
+     "szi": 1156.9666,
+     "entryPx": 1459.24,
+     "notionalUsd": 1686394.51616,
+     "leverage": "10x cross",
+     "liqPx": 9700.7940209523,
+     "uPnl": 1905.90177,
      "entryTime": null,
      "entrySince": null
     }
    ],
    "rankPnl": 20,
-   "rankRoi": 16,
+   "rankRoi": 18,
+   "changes": {
+    "h1": {},
+    "h4": {}
+   }
+  },
+  {
+   "addr": "0x8f3c142fb2126d855ad1ef6c13376c7a687d33a6",
+   "name": null,
+   "accountValue": 16238915.061178,
+   "monthPnl": 5038882.3826439995,
+   "monthRoi": 3.4157962067,
+   "positions": [
+    {
+     "coin": "BTC",
+     "side": "short",
+     "szi": 1e-05,
+     "entryPx": 76909.9,
+     "notionalUsd": 0.47526,
+     "leverage": "20x cross",
+     "liqPx": 13445774.024691358,
+     "uPnl": 0.293839,
+     "entryTime": 1793674134210,
+     "entrySince": null
+    }
+   ],
+   "rankPnl": 21,
+   "rankRoi": 1,
+   "changes": {
+    "h1": {},
+    "h4": {}
+   }
+  },
+  {
+   "addr": "0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+   "name": "GordonGekkko",
+   "accountValue": 11973484.111519,
+   "monthPnl": 1992861.092696,
+   "monthRoi": 2.0630249193,
+   "positions": [
+    {
+     "coin": "BTC",
+     "side": "long",
+     "szi": 1.2,
+     "entryPx": 45848.5,
+     "notionalUsd": 57031.2,
+     "leverage": "40x cross",
+     "liqPx": null,
+     "uPnl": 2013.0,
+     "entryTime": null,
+     "entrySince": null
+    }
+   ],
+   "rankPnl": 28,
+   "rankRoi": 5,
+   "changes": {
+    "h1": {},
+    "h4": {}
+   }
+  },
+  {
+   "addr": "0x007d76eec0ba411ce873a8819df50dd443d967a0",
+   "name": null,
+   "accountValue": 14161288.100769,
+   "monthPnl": 2024575.087453,
+   "monthRoi": 1.9762200587,
+   "positions": [
+    {
+     "coin": "ETH",
+     "side": "short",
+     "szi": 3890.0,
+     "entryPx": 1421.85,
+     "notionalUsd": 5670064.0,
+     "leverage": "25x cross",
+     "liqPx": 4266.4575133525,
+     "uPnl": -139030.719418,
+     "entryTime": 1767458245366,
+     "entrySince": null
+    }
+   ],
+   "rankPnl": 27,
+   "rankRoi": 6,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1479,99 +1548,24 @@
   {
    "addr": "0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5",
    "name": null,
-   "accountValue": 10746054.385153,
-   "monthPnl": 3458344.019674,
-   "monthRoi": 1.9836022771,
+   "accountValue": 10843247.575296,
+   "monthPnl": 3152289.858412,
+   "monthRoi": 1.7304446787,
    "positions": [
     {
      "coin": "ETH",
      "side": "long",
      "szi": 8003.1332,
      "entryPx": 1519.57,
-     "notionalUsd": 11650080.967908,
+     "notionalUsd": 11665366.95232,
      "leverage": "20x cross",
-     "liqPx": 672.0220468851,
-     "uPnl": -511272.444694,
+     "liqPx": 671.4430880902,
+     "uPnl": -495986.460282,
      "entryTime": 1795202291927,
      "entrySince": null
     }
    ],
    "rankPnl": 24,
-   "rankRoi": 5,
-   "changes": {
-    "h1": {},
-    "h4": {}
-   }
-  },
-  {
-   "addr": "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
-   "name": null,
-   "accountValue": 11572403.348694,
-   "monthPnl": 1826239.551339,
-   "monthRoi": 1.4525188802,
-   "positions": [
-    {
-     "coin": "BTC",
-     "side": "short",
-     "szi": 132.49928,
-     "entryPx": 48147.3,
-     "notionalUsd": 6196063.83064,
-     "leverage": "20x cross",
-     "liqPx": 117907.4223733513,
-     "uPnl": 183427.665765,
-     "entryTime": null,
-     "entrySince": 1796422274002
-    },
-    {
-     "coin": "ETH",
-     "side": "short",
-     "szi": 163.4882,
-     "entryPx": 1440.89,
-     "notionalUsd": 237988.137858,
-     "leverage": "20x cross",
-     "liqPx": 58690.8397991475,
-     "uPnl": -2418.911028,
-     "entryTime": 1796561478116,
-     "entrySince": null
-    },
-    {
-     "coin": "SOL",
-     "side": "long",
-     "szi": 5941.95,
-     "entryPx": 58.1003,
-     "notionalUsd": 339933.01755,
-     "leverage": "20x cross",
-     "liqPx": null,
-     "uPnl": -5296.527955,
-     "entryTime": null,
-     "entrySince": 1796422973909
-    },
-    {
-     "coin": "DOGE",
-     "side": "short",
-     "szi": 191029.0,
-     "entryPx": 0.048062,
-     "notionalUsd": 9053.246368,
-     "leverage": "10x cross",
-     "liqPx": 47.6313766293,
-     "uPnl": 127.990711,
-     "entryTime": null,
-     "entrySince": 1796422242611
-    },
-    {
-     "coin": "XRP",
-     "side": "short",
-     "szi": 363561.0,
-     "entryPx": 0.795754,
-     "notionalUsd": 283559.40195,
-     "leverage": "20x cross",
-     "liqPx": 26.3922307177,
-     "uPnl": 5745.906966,
-     "entryTime": 1796424683758,
-     "entrySince": null
-    }
-   ],
-   "rankPnl": 28,
    "rankRoi": 7,
    "changes": {
     "h1": {},
@@ -1581,19 +1575,19 @@
   {
    "addr": "0x558072bed86151b5f992144785e4c4f8059f9c55",
    "name": null,
-   "accountValue": 11077975.985479001,
-   "monthPnl": 365127.026168,
-   "monthRoi": 1.3891856994,
+   "accountValue": 11175727.629842,
+   "monthPnl": 371509.405074,
+   "monthRoi": 1.4134685075,
    "positions": [
     {
      "coin": "BTC",
      "side": "long",
      "szi": 3.13532,
      "entryPx": 47625.6,
-     "notionalUsd": 146616.96916,
+     "notionalUsd": 149009.21832,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": -2704.68593,
+     "uPnl": -312.43677,
      "entryTime": 1777989103644,
      "entrySince": null
     },
@@ -1602,16 +1596,91 @@
      "side": "long",
      "szi": 101.7004,
      "entryPx": 1461.78,
-     "notionalUsd": 148044.255276,
+     "notionalUsd": 148238.50304,
      "leverage": "20x cross",
      "liqPx": null,
-     "uPnl": -619.889484,
+     "uPnl": -425.64172,
      "entryTime": null,
      "entrySince": 1795445730918
     }
    ],
-   "rankPnl": 33,
+   "rankPnl": 34,
    "rankRoi": 9,
+   "changes": {
+    "h1": {},
+    "h4": {}
+   }
+  },
+  {
+   "addr": "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+   "name": null,
+   "accountValue": 11447063.061235,
+   "monthPnl": 1555236.842471,
+   "monthRoi": 1.2199550442,
+   "positions": [
+    {
+     "coin": "BTC",
+     "side": "short",
+     "szi": 270.63774,
+     "entryPx": 47402.0,
+     "notionalUsd": 12862329.23124,
+     "leverage": "20x cross",
+     "liqPx": 81203.2592167077,
+     "uPnl": -33534.583908,
+     "entryTime": null,
+     "entrySince": 1796569103740
+    },
+    {
+     "coin": "ETH",
+     "side": "short",
+     "szi": 3017.4244,
+     "entryPx": 1444.81,
+     "notionalUsd": 4398197.80544,
+     "leverage": "20x cross",
+     "liqPx": 4455.9585131741,
+     "uPnl": -38574.386773,
+     "entryTime": null,
+     "entrySince": 1796568437136
+    },
+    {
+     "coin": "SOL",
+     "side": "short",
+     "szi": 8911.12,
+     "entryPx": 56.8928,
+     "notionalUsd": 513895.37928,
+     "leverage": "20x cross",
+     "liqPx": 1068.0006831819,
+     "uPnl": -6916.794093,
+     "entryTime": null,
+     "entrySince": 1796578093004
+    },
+    {
+     "coin": "DOGE",
+     "side": "short",
+     "szi": 512446.0,
+     "entryPx": 0.046849,
+     "notionalUsd": 24461.60981,
+     "leverage": "10x cross",
+     "liqPx": 17.1984694706,
+     "uPnl": -453.64524,
+     "entryTime": null,
+     "entrySince": 1796577204253
+    },
+    {
+     "coin": "XRP",
+     "side": "short",
+     "szi": 371905.0,
+     "entryPx": 0.787113,
+     "notionalUsd": 289639.614,
+     "leverage": "20x cross",
+     "liqPx": 24.9870974648,
+     "uPnl": 3091.927705,
+     "entryTime": null,
+     "entrySince": 1796568512264
+    }
+   ],
+   "rankPnl": 30,
+   "rankRoi": 12,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1620,19 +1689,19 @@
   {
    "addr": "0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11",
    "name": null,
-   "accountValue": 13022555.327185,
-   "monthPnl": 5064667.351128,
-   "monthRoi": 1.0438873512,
+   "accountValue": 12864160.285817,
+   "monthPnl": 4795752.36832,
+   "monthRoi": 0.9666426297,
    "positions": [
     {
      "coin": "BTC",
      "side": "short",
      "szi": 1.0,
      "entryPx": 70073.0,
-     "notionalUsd": 46763.0,
+     "notionalUsd": 47526.0,
      "leverage": "5x cross",
-     "liqPx": 11644351.373211853,
-     "uPnl": 23310.086196,
+     "liqPx": 11646362.15834963,
+     "uPnl": 22547.086196,
      "entryTime": null,
      "entrySince": null
     },
@@ -1641,43 +1710,16 @@
      "side": "short",
      "szi": 6803.6279,
      "entryPx": 1862.69,
-     "notionalUsd": 9903973.097751,
+     "notionalUsd": 9916968.02704,
      "leverage": "7x cross",
-     "liqPx": 3147.7743052153,
-     "uPnl": 2769132.291453,
-     "entryTime": null,
-     "entrySince": null
-    }
-   ],
-   "rankPnl": 21,
-   "rankRoi": 11,
-   "changes": {
-    "h1": {},
-    "h4": {}
-   }
-  },
-  {
-   "addr": "0x519c721de735f7c9e6146d167852e60d60496a47",
-   "name": null,
-   "accountValue": 23762449.574761,
-   "monthPnl": 4184862.823796,
-   "monthRoi": 0.4585725878,
-   "positions": [
-    {
-     "coin": "BTC",
-     "side": "short",
-     "szi": 125.0,
-     "entryPx": 44934.9,
-     "notionalUsd": 5845375.0,
-     "leverage": "20x cross",
-     "liqPx": 222982.9177791921,
-     "uPnl": -228502.976566,
+     "liqPx": 3149.8663566538,
+     "uPnl": 2756137.362164,
      "entryTime": null,
      "entrySince": null
     }
    ],
    "rankPnl": 22,
-   "rankRoi": 19,
+   "rankRoi": 13,
    "changes": {
     "h1": {},
     "h4": {}
@@ -1687,84 +1729,84 @@
  "aggregates": [
   {
    "coin": "BTC",
-   "long": 5,
-   "short": 17,
-   "longNotional": 80708887.85657,
-   "shortNotional": 218986601.40633994,
-   "totalNotional": 299695489.26290995,
-   "score": -46
+   "long": 4,
+   "short": 20,
+   "longNotional": 70615619.31432,
+   "shortNotional": 286834652.06345993,
+   "totalNotional": 357450271.37777996,
+   "score": -60
   },
   {
    "coin": "ETH",
-   "long": 4,
-   "short": 17,
-   "longNotional": 11883948.629652001,
-   "shortNotional": 174090646.561074,
-   "totalNotional": 185974595.19072598,
-   "score": -87
+   "long": 3,
+   "short": 18,
+   "longNotional": 11886913.98976,
+   "shortNotional": 189533863.52975994,
+   "totalNotional": 201420777.51951995,
+   "score": -88
   },
   {
    "coin": "SOL",
-   "long": 5,
-   "short": 7,
-   "longNotional": 4473258.09559,
-   "shortNotional": 47076486.318179995,
-   "totalNotional": 51549744.41377,
-   "score": -83
+   "long": 4,
+   "short": 8,
+   "longNotional": 4435582.3005,
+   "shortNotional": 52477181.611590005,
+   "totalNotional": 56912763.91209,
+   "score": -84
   },
   {
    "coin": "XRP",
-   "long": 5,
-   "short": 7,
-   "longNotional": 6432606.427,
-   "shortNotional": 11964216.95385,
-   "totalNotional": 18396823.38085,
-   "score": -30
+   "long": 4,
+   "short": 8,
+   "longNotional": 6897699.204,
+   "shortNotional": 12262498.8288,
+   "totalNotional": 19160198.0328,
+   "score": -28
   },
   {
    "coin": "DOGE",
    "long": 2,
    "short": 8,
-   "longNotional": 146214.177536,
-   "shortNotional": 3696006.300768,
-   "totalNotional": 3842220.478304,
-   "score": -92
+   "longNotional": 115220.06984,
+   "shortNotional": 3668452.4119499996,
+   "totalNotional": 3783672.4817899996,
+   "score": -94
   },
   {
    "coin": "BNB",
    "long": 2,
    "short": 6,
-   "longNotional": 873818.834168,
-   "shortNotional": 430454.08917000005,
-   "totalNotional": 1304272.9233380002,
+   "longNotional": 873690.311478,
+   "shortNotional": 434296.23454199993,
+   "totalNotional": 1307986.54602,
    "score": 34
   },
   {
    "coin": "TAO",
    "long": 2,
    "short": 5,
-   "longNotional": 21473.74091,
-   "shortNotional": 746908.5132500001,
-   "totalNotional": 768382.2541600001,
+   "longNotional": 21961.270650000002,
+   "shortNotional": 712210.1646000001,
+   "totalNotional": 734171.4352500001,
    "score": -94
   },
   {
    "coin": "AVAX",
    "long": 3,
    "short": 2,
-   "longNotional": 207563.309518,
-   "shortNotional": 138804.390148,
-   "totalNotional": 346367.699666,
+   "longNotional": 219697.77131500002,
+   "shortNotional": 147507.248735,
+   "totalNotional": 367205.02005000005,
    "score": 20
   },
   {
    "coin": "ATOM",
    "long": 2,
    "short": 1,
-   "longNotional": 115229.029036,
-   "shortNotional": 24570.48,
-   "totalNotional": 139799.509036,
-   "score": 65
+   "longNotional": 145673.811726,
+   "shortNotional": 24644.28,
+   "totalNotional": 170318.091726,
+   "score": 71
   }
  ]
 }
